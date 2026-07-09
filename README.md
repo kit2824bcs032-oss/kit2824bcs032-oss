@@ -10,7 +10,7 @@ Java Developer | DSA Learner | Future Software Engineer
 - 💻 I enjoy solving programming problems
 - 🚀 I am building Java projects to improve my skills
 - 🎯 My goal is to become a Software Developer
-- 📫 Reach me at: YOUR EMAIL
+- 📫 Reach me at: kit28.24bcs032@gmail.com
 
 🌐 Connect With Me
 
