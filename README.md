@@ -14,16 +14,14 @@ Java Developer | DSA Learner | Future Software Engineer
 
 🌐 Connect With Me
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)" (YOUR_LINKEDIN_LINK)
-""Portfolio" (https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)" (YOUR_PORTFOLIO_LINK)
+""LinkedIn" (https://www.linkedin.com/in/dhanush-n-445749351?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+""Portfolio" (
 
 🛠️ Tech Stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,html,css,mysql,git,github,vscode,idea" />
 </p>🚀 Current Projects
-
-- 🛑 Accident Management System using Java and MySQL
 - 📚 DSA Practice Programs in Java
 - 💻 Personal Portfolio Website
 
